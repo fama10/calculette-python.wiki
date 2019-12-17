@@ -1,2 +1,2 @@
 Mes fonctions(addition,soustraction, multiplication, division) prend chacune deux valeurs a et b.
-La valeur b est vérifié pour la division pour voir s'il est différent de zéro avant de faire la division. 
+La valeur b est vérifié pour la division pour voir s'il est différent de zéro avant de faire la division. Si la valeur de b est egale à zéro dans ce cas il génére une erreur.

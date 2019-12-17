@@ -1,0 +1,1 @@
+Le lien qui existe entre les deux fichiers est que l'un contient mon programme principal l'autre contient la description de mes fonctions et l'explication de la valeur b utilisée par la division.
